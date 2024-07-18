@@ -23,8 +23,28 @@
 8. Reemplazo del sistema por otro proveedor:
    - Ante esta situación, la empresa debería actuar éticamente brindando toda la colaboración necesaria al cliente y manteniendo una conducta profesional con los colegas involucrados.
 
-Evidencia 3 "ETICA":
+1. Requerimientos del código programado según la legislación vigente:
+El código programado debe cumplir con las leyes de propiedad intelectual, protección de datos personales y cualquier otra normativa relevante en el ámbito tecnológico. Debe respetar los derechos de autor, no infringir patentes u otros derechos de propiedad intelectual, y garantizar la seguridad y privacidad de los datos.
 
+2. Pasos para que el programa sea parte del Registro Nacional de Software:
+Debes verificar los requisitos específicos del Registro Nacional de Software en tu país, que pueden incluir la presentación de documentación técnica, legal y administrativa sobre el programa, sus funcionalidades y su titularidad.
+
+3. Protección del código replicado según la Ley de Propiedad Intelectual:
+La Ley de Propiedad Intelectual puede salvaguardar al software al otorgar derechos exclusivos al autor sobre su creación. En caso de duplicación no autorizada, el titular puede recurrir a esta ley para hacer valer sus derechos y tomar acciones legales contra la infracción.
+
+4. Respaldos legales a nivel internacional para reutilización no autorizada del código:
+En el ámbito internacional, el código puede estar protegido por acuerdos internacionales como el Convenio de Berna o tratados sobre propiedad intelectual. La empresa afectada podría recurrir a estos instrumentos legales para defender sus derechos.
+
+5. Protección de datos ante adulteración a nivel internacional:
+En caso de adulteración de datos a nivel internacional, las empresas pueden basarse en regulaciones como el Reglamento General de Protección de Datos (RGPD) en la Unión Europea o leyes locales que establezcan medidas de seguridad y notificación en caso de violaciones.
+
+6. Implementación de seguridad según la Ley de Protección de Datos Personales:
+La Ley de Protección de Datos Personales exige medidas técnicas y organizativas para garantizar la seguridad de los datos personales. Esto implica implementar controles de acceso, cifrado, auditorías periódicas y otras medidas para proteger la información.
+
+7. Denuncia por divulgación de datos personales y respaldo jurídico:
+En caso de una denuncia por divulgación indebida de datos personales, el usuario podría recurrir a leyes específicas sobre protección de datos o privacidad en su jurisdicción. La empresa deberá demostrar que cumplió con las normativas vigentes y tomó medidas adecuadas para proteger la información.
+
+Evidencia 3 de "ETICA":
 
 1. Requerimientos del código programado según la legislación vigente:
 El código programado debe cumplir con las leyes de propiedad intelectual, protección de datos personales y cualquier otra normativa relevante en el ámbito tecnológico. Debe respetar los derechos de autor, no infringir patentes u otros derechos de propiedad intelectual, y garantizar la seguridad y privacidad de los datos.
