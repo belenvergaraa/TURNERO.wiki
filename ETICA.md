@@ -1,3 +1,5 @@
+Evidencia 2:
+
 1. Conformación legal de la empresa:
    - La empresa podría constituirse como una sociedad de responsabilidad limitada (SRL), con socios fundadores que serían belen vergara y giuliana spaccesi los accionistas. Se designaría un CEO o director ejecutivo para liderar la empresa, y se contratarían empleados bajo un contrato laboral.
    - Respecto al contrato, se incluirían cláusulas sobre confidencialidad, no competencia, propiedad intelectual y derechos de autor, entre otras.
